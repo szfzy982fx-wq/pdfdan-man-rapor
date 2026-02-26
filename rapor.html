@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<tr lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karacabayinvest - Değerleme Raporu</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #333; line-height: 1.6; margin: 0; padding: 20px; background: #f4f4f4; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 40px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        
+        /* Başlık Alanı */
+        header { border-bottom: 2px solid #2c3e50; padding-bottom: 20px; margin-bottom: 30px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: bold; color: #2c3e50; }
+        .report-meta { text-align: right; font-size: 0.9em; color: #666; }
+
+        /* Bölüm Stilleri */
+        h2 { color: #2980b9; border-left: 5px solid #2980b9; padding-left: 10px; margin-top: 40px; }
+        
+        /* Tablo Stili (Piyasa Analizi için) */
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        th { background-color: #f2f2f2; color: #333; }
+        
+        /* Özellik Listesi (Grid) */
+        .features-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        .feature-item { background: #fafafa; padding: 10px; border-radius: 5px; }
+        
+        /* Danışman Kartı */
+        .agent-card { display: flex; align-items: center; background: #eef2f3; padding: 20px; border-radius: 8px; margin-bottom: 30px; }
+        .agent-info { margin-left: 20px; }
+        
+        /* Footer */
+        footer { margin-top: 50px; font-size: 0.8em; text-align: center; color: #777; border-top: 1px solid #ddd; padding-top: 20px; }
+        
+        @media print {
+            body { background: white; }
+            .container { box-shadow: none; margin: 0; width: 100%; max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo">KARACABAYINVEST</div>
+        <div class="report-meta">
+            <strong>Tarih:</strong> 27.02.2026<br>
+            <strong>Mülk:</strong> Kepez Göksu, Antalya
+        </div>
+    </header>
+
+    <div class="agent-card">
+        <div style="width: 80px; height: 80px; background: #ccc; border-radius: 50%; display: flex; align-items: center; justify-content: center;">FOTO</div>
+        <div class="agent-info">
+            <h3>Yılmaz Karacabay</h3>
+            <p>Gayrimenkul Danışmanı & Yatırım Uzmanı</p>
+            <p>📧 iletisim@karacabayinvest.com | 📞 +90 5XX XXX XX XX</p>
+        </div>
+    </div>
+
+    <h2>Mülk Özellikleri</h2>
+    <div class="features-grid">
+        <div class="feature-item"><strong>Oda Sayısı:</strong> 3+1</div>
+        <div class="feature-item"><strong>Brüt Alan:</strong> 145 m²</div>
+        <div class="feature-item"><strong>Bina Yaşı:</strong> 5</div>
+        <div class="feature-item"><strong>Isıtma:</strong> Klima / Doğalgaz</div>
+        <div class="feature-item"><strong>Cephe:</strong> Güney - Doğu</div>
+        <div class="feature-item"><strong>Tapu Durumu:</strong> Kat Mülkiyetli</div>
+    </div>
+
+    <h2>Piyasa Değer Analizi</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Bölge</th>
+                <th>Ort. m² Fiyatı</th>
+                <th>Ort. Satış Fiyatı</th>
+                <th>Geri Dönüş (Yıl)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Kepez (Genel)</td>
+                <td>25.000 ₺</td>
+                <td>3.500.000 ₺</td>
+                <td>16 Yıl</td>
+            </tr>
+            <tr>
+                <td>Göksu Mah.</td>
+                <td>28.000 ₺</td>
+                <td>4.060.000 ₺</td>
+                <td>18 Yıl</td>
+            </tr>
+            <tr>
+                <td><strong>Mülkünüz</strong></td>
+                <td><strong>30.000 ₺</strong></td>
+                <td><strong>4.350.000 ₺</strong></td>
+                <td><strong>-</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Konum ve Çevre Analizi</h2>
+    <p>Mülk, tramvay hattına 500m mesafede olup, gelişim aksı üzerindedir. Yakın çevresinde okul ve semt pazarı bulunmaktadır.</p>
+    <div style="width: 100%; height: 200px; background: #eee; display: flex; align-items: center; justify-content: center;">
+        HARİTA ALANI (Google Maps Embed Kodu Buraya Gelecek)
+    </div>
+
+    <footer>
+        <p>Yasal Uyarı: Bu rapordaki veriler piyasa koşullarına göre tahmini olarak hazırlanmış olup, kesin taahhüt içermez. Yatırım kararı vermeden önce detaylı inceleme yapılması önerilir.</p>
+    </footer>
+</div>
+
+</body>
+</html>
